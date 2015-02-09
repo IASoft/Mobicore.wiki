@@ -1,1 +1,1 @@
-Welcome to the **Mobicore **wiki!
+Welcome to the **Mobicore** wiki!
